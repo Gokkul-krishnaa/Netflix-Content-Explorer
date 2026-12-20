@@ -1,0 +1,23 @@
+{
+  "rows_raw": 7787,
+  "missing_raw": {
+    "director": 2389,
+    "cast": 718,
+    "country": 507,
+    "date_added": 10,
+    "rating": 7
+  },
+  "rating_duration_swaps": 0,
+  "duplicates_removed": 1,
+  "rows_dropped_no_date": 10,
+  "movie_duration_iqr": {
+    "q1": 86.0,
+    "q3": 114.0,
+    "lower_fence": 44.0,
+    "upper_fence": 156.0,
+    "outliers_flagged": 337
+  },
+  "tv_seasons_max": 16.0,
+  "rows_clean": 7776,
+  "missing_clean": 0
+}
